@@ -1,5 +1,5 @@
 # TODO
-* UDT's for ADT's ex. array of classes etc. (Currently only supports type assigning, but it has no type referece.)
+* global calls / static calls
 * if, else, elif statements
 * for statements
 * while statements
