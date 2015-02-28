@@ -4,6 +4,7 @@
 * for statements
 * while statements
 * foreach statements
+* templates + mixin
 * ...
 
 # Bugs
