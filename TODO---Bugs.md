@@ -1,5 +1,4 @@
 # TODO
-* global calls / static calls
 * if, else, elif statements
 * for statements
 * while statements
